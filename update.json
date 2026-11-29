@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.5",
+  "versionCode": 26,
+  "versionName": "2.0.6",
   "force": false,
   "inAppDownload": true,
-  "message": "AshuBhai VIP v2.0.5: New Golden Obsidian floating window UI with animated switches & cards!",
+  "message": "AshuBhai VIP v2.0.6: Instant GitHub update check + Golden floating window UI + animated intro!",
   "url": "https://github.com/ASHU0098482/ashubhaiog-releases/releases/latest/download/AshuBhai_New_Update_signed.apk"
 }
