@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "2.0.9",
+  "versionCode": 30,
+  "versionName": "2.1.0",
   "force": true,
   "inAppDownload": true,
-  "message": "AshuBhai OG v2.0.9: Updated & verified for Free Fire MAX v2.136.1, improved launcher fallback & stability fixes!",
+  "message": "AshuBhai OG v2.1.0: Fixed Free Fire MAX v2.136.1 protocol (CARRY_ACK framing, GZIP/ZipXOR decompression, multi-frame bundle unwrapping/rebuilding, and gs_proxy endpoint scanning)!",
   "url": "https://github.com/ASHU0098482/ashubhaiog-releases/releases/latest/download/AshuBhai_New_Update_signed.apk"
 }
