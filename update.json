@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "2.1.3",
+  "versionCode": 34,
+  "versionName": "2.1.4",
   "force": true,
   "inAppDownload": true,
-  "message": "AshuBhai OG v2.1.3: Added FF MAX v2.136.1 FLAG_XOR (0x10) SipHash+xorshift decryption, S2C_Hello_Res SessionSecretKey tracking, 20001/20012/20038/20014 & C2S camera decoders, IPv6 VPN bypass fix, 4KB TCP scan buffer, and live V136 overlay diagnostics.",
+  "message": "AshuBhai OG v2.1.4: Fixed S2C_Hello_Res System.IO.BinaryReader 4-byte LE SessionSecretKey extraction across all tags, added Tag 2 encapsulated msg unwrapping, and expanded live V136 per-tag diagnostics.",
   "url": "https://github.com/ASHU0098482/ashubhaiog-releases/releases/latest/download/AshuBhai_New_Update_signed.apk"
 }
