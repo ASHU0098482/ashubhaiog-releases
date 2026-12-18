@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "2.1.1",
+  "versionCode": 32,
+  "versionName": "2.1.2",
   "force": true,
   "inAppDownload": true,
-  "message": "AshuBhai OG v2.1.1: Fixed launch VerifyError crash in RawFrameDecoder.shiftDownlink and hardened v2.136.1 protocol hooks!",
+  "message": "AshuBhai OG v2.1.2: Fixed FF MAX v2.136.1 per-endpoint UDP masks, ZIP-before-TEA order, and bundled CRC7 verification for Views/ESP.",
   "url": "https://github.com/ASHU0098482/ashubhaiog-releases/releases/latest/download/AshuBhai_New_Update_signed.apk"
 }
